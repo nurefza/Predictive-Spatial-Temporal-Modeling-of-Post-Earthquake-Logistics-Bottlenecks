@@ -1,0 +1,10 @@
+streamlit
+folium
+streamlit-folium
+osmnx
+networkx
+geopandas
+pandas
+joblib
+xgboost
+scikit-learn
